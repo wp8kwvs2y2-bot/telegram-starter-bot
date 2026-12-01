@@ -5,7 +5,16 @@ import { InlineKeyboard } from "grammy"
 
 export function registerCommands(bot) {
   bot.command("start", (ctx) =>
-    ctx.reply(`Hi ${ctx.from?.first_name ?? "there"}. I am alive and hosted on FadeHost. Send /help to see what I can do.`, {
+    ctx.reply(``Привет, ${ctx.from?.first_name ?? "друг"}! Добро пожаловать в ЗНАКОМЧИК! ❤️
+Я создан полькой для всех!
+Здесь можно знакомиться, общаться и находить новых друзей.
+
+Witaj w ЗНАКОМЧИК! ❤️
+Zostałam stworzona przez Polkę dla każdego!
+Możesz tu poznawać ludzi, rozmawiać i nawiązywać nowe znajomości.
+
+Уважение обязательно. Ненависть, расизм, ксенофобия, гомофобия, трансфобия и травля запрещены.
+Szacunek to podstawa. Nie tolerujemy nienawiści, rasizmu, ksenofobii, homofobii, transfobii ani nękania.``, {
       reply_markup: new InlineKeyboard().text("Ping me", "ping"),
     }),
   )
